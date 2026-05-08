@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "40535983234",
+    "project_id": "lipambio",
+    "storage_bucket": "lipambio.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:40535983234:android:4b7bbcbbe49ec7cae2a09b",
+        "android_client_info": {
+          "package_name": "com.example.lipambio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBya1jZF_MxbYQNZOXLnmrX-d_Y9F9D0Jg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
